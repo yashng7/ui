@@ -1,0 +1,30 @@
+{
+  "name": "button",
+  "description": "A versatile button component with multiple variants and sizes.",
+  "dependencies": ["@radix-ui/react-slot"],
+  "tags": ["button", "action", "form"],
+  "componentFile": "ui/button.tsx",
+  "usageExample": "import { Button } from \"@/components/ui/button\"\n\nexport function Example() {\n  return (\n    <div className=\"flex gap-2\">\n      <Button variant=\"default\">Default</Button>\n      <Button variant=\"secondary\">Secondary</Button>\n      <Button variant=\"outline\">Outline</Button>\n      <Button variant=\"ghost\">Ghost</Button>\n    </div>\n  )\n}",
+  "pageStructure": [
+    {
+      "type": "hero",
+      "title": "Button",
+      "description": "A versatile button component with multiple variants and sizes."
+    },
+    {
+      "type": "preview",
+      "componentType": "buttons",
+      "variants": ["default", "secondary", "outline", "ghost"],
+      "layout": "horizontal"
+    },
+    {
+      "type": "installation",
+      "dependencies": ["@radix-ui/react-slot", "class-variance-authority", "clsx", "tailwind-merge"],
+      "componentPath": "components/ui/button.tsx"
+    },
+    {
+      "type": "usage",
+      "code": "import { Button } from \"@/components/ui/button\"\n\nexport function Example() {\n  return (\n    <div className=\"flex gap-2\">\n      <Button variant=\"default\">Default</Button>\n      <Button variant=\"secondary\">Secondary</Button>\n      <Button variant=\"outline\">Outline</Button>\n      <Button variant=\"ghost\">Ghost</Button>\n    </div>\n  )\n}"
+    }
+  ]
+}

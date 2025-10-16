@@ -1,0 +1,31 @@
+{
+    "name": "Sheet",
+    "description": "A dialog that slides in from the side of the screen.",
+    "dependencies": ["@radix-ui/react-dialog"],
+    "tags": ["overlay", "dialog"],
+    "componentFile": "ui/sheet.tsx",
+    "usageExample": "import { Sheet, SheetTrigger, SheetContent, SheetHeader, SheetTitle } from '@/components/ui/sheet'",
+    "pageStructure": [
+      {
+        "type": "hero",
+        "title": "Sheet",
+        "description": "A dialog that slides in from the side of the screen."
+      },
+      {
+        "type": "preview",
+        "componentType": "sheet",
+        "triggerText": "Open Sheet",
+        "title": "Sheet Title",
+        "content": "Sheet content goes here."
+      },
+      {
+        "type": "installation",
+        "dependencies": ["@radix-ui/react-dialog"],
+        "componentPath": "components/ui/sheet.tsx"
+      },
+      {
+        "type": "usage",
+        "code": "import { Sheet, SheetTrigger, SheetContent, SheetHeader, SheetTitle } from '@/components/ui/sheet'"
+      }
+    ]
+  }

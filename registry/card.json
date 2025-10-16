@@ -1,0 +1,38 @@
+{
+    "name": "Card",
+    "description": "A container for content and actions about a single subject.",
+    "dependencies": [],
+    "tags": ["layout", "container"],
+    "componentFile": "ui/card.tsx",
+    "usageExample": "import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card'",
+    "pageStructure": [
+      {
+        "type": "hero",
+        "title": "Card",
+        "description": "A container for content and actions about a single subject."
+      },
+      {
+        "type": "preview",
+        "componentType": "card",
+        "width": "w-80",
+        "showHeader": true,
+        "showContent": true,
+        "showFooter": true,
+        "header": {
+          "title": "Card Title",
+          "description": "Card description goes here."
+        },
+        "content": "Card content goes here.",
+        "footer": "Card footer content."
+      },
+      {
+        "type": "installation",
+        "dependencies": [],
+        "componentPath": "components/ui/card.tsx"
+      },
+      {
+        "type": "usage",
+        "code": "import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card'"
+      }
+    ]
+  }

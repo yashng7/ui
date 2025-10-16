@@ -1,0 +1,29 @@
+{
+    "name": "Badge",
+    "description": "A small status descriptor for UI elements.",
+    "dependencies": [],
+    "tags": ["display", "status"],
+    "componentFile": "ui/badge.tsx",
+    "usageExample": "import { Badge } from '@/components/ui/badge'",
+    "pageStructure": [
+      {
+        "type": "hero",
+        "title": "Badge",
+        "description": "A small status descriptor for UI elements."
+      },
+      {
+        "type": "preview",
+        "componentType": "badges",
+        "variants": ["default", "secondary", "outline", "destructive"]
+      },
+      {
+        "type": "installation",
+        "dependencies": [],
+        "componentPath": "components/ui/badge.tsx"
+      },
+      {
+        "type": "usage",
+        "code": "import { Badge } from '@/components/ui/badge'"
+      }
+    ]
+  }

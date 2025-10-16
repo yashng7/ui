@@ -1,0 +1,31 @@
+{
+    "name": "Input",
+    "description": "A control that allows users to enter and edit text.",
+    "dependencies": [],
+    "tags": ["form", "control"],
+    "componentFile": "ui/input.tsx",
+    "usageExample": "import { Input } from '@/components/ui/input'",
+    "pageStructure": [
+      {
+        "type": "hero",
+        "title": "Input",
+        "description": "A control that allows users to enter and edit text."
+      },
+      {
+        "type": "preview",
+        "componentType": "inputs",
+        "width": "w-80",
+        "count": 2,
+        "placeholders": ["Email", "Password"]
+      },
+      {
+        "type": "installation",
+        "dependencies": [],
+        "componentPath": "components/ui/input.tsx"
+      },
+      {
+        "type": "usage",
+        "code": "import { Input } from '@/components/ui/input'"
+      }
+    ]
+  }
